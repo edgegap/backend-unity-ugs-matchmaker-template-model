@@ -182,7 +182,7 @@ public class EdgegapAllocator(IGameApiClient gameApiClient, IEdgegapHttpClientFa
 		
 							return new PollResponse(PollStatus.Error)
 							{
-								Message = $"Requested port {PortName} is not exposed by the deployment. Please verify the name of the port in the Edgegap dashboard."
+								Message = $"Requested port {PortName} is not exposed by the deployment. Please verify the name of the port in the Edgegap application version (see scripts/edgegap-setup)."
 							};
 						}
 

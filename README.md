@@ -1,5 +1,7 @@
 # Matchmaker hosting providers
 
+![Add game servers to UGS Matchmaker](docs/images/card.jpg)
+
 A collection of example integrations to connect Unity Matchmaker with various game server hosting providers.
 
 ## Purpose and scope
@@ -30,7 +32,7 @@ Then select the hosting provider that you want to use under `modules/<provider_n
 - **AgonesAllocator** - Agones integration
 - **GameLiftAllocator** - AWS GameLift integration
 - **PlayFabAllocator** - Microsoft PlayFab integration
-- **EdgegapAllocator** - Edgegap integration
+- **EdgegapAllocator** - Edgegap integration (`scripts/edgegap-setup.sh` / `.ps1` create the registry, app and version through the Edgegap API)
 - **GameyeAllocator** - Gameye integration
 - **RocketScienceAllocator** - Multiplay by Rocket Science integration
 - **LocalServerAllocator** - a server running on your own machine, for local development and testing (interim; not a hosting provider)
